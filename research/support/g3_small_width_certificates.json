@@ -1,0 +1,1492 @@
+[
+  {
+    "k": 7,
+    "v": 1,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 2,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 3,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 4,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 5,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row5_-1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 6,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row5_-1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row4_-1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 7,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row5_-1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row4_-1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 1,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 2,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 3,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 4,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 5,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 6,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 7,
+    "v": 7,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 1,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 2,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 3,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 4,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 5,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 6,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row5_-1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 7,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row5_-1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 8,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "9/8",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row5_-1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row5_-1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 1,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 2,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 3,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 4,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 5,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 6,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 7,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 8,
+    "v": 8,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 1,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 2,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 3,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 4,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 5,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 6,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 7,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 8,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 9,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "9/8",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row5_-1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 1,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 2,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 3,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 4,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 5,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 6,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 7,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 8,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 9,
+    "v": 9,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 1,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 2,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 3,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 4,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 5,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 6,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 7,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 8,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 9,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "9/8",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 10,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "9/8",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 1,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 2,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 3,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 4,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 5,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 6,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 7,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 8,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row4_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 9,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 10,
+    "v": 10,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row4_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 1,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 2,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 3,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 4,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 5,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 6,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 7,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 8,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "9/8",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 9,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "9/8",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 10,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "17/16",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "17/16",
+        "b": "9/8",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 11,
+    "drop_depth": 3,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "17/16",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "17/16",
+        "b": "9/8",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "9/8",
+        "b": "5/4",
+        "polynomial": "row2plus"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 1,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 2,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 3,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 4,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 5,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 6,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "2",
+        "polynomial": "row5_1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 7,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 8,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 9,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "3/2",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 10,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  },
+  {
+    "k": 11,
+    "v": 11,
+    "drop_depth": 4,
+    "intervals": [
+      {
+        "a": "1",
+        "b": "5/4",
+        "polynomial": "row5_1"
+      },
+      {
+        "a": "5/4",
+        "b": "3/2",
+        "polynomial": "row1"
+      },
+      {
+        "a": "3/2",
+        "b": "2",
+        "polynomial": "row1"
+      }
+    ],
+    "failed": []
+  }
+]

@@ -1,0 +1,4288 @@
+[
+  {
+    "degree": 6,
+    "holes": [
+      1,
+      3,
+      5
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 7,
+    "holes": [
+      1,
+      3,
+      5
+    ],
+    "unit_trace": [],
+    "explicit_exception": true
+  },
+  {
+    "degree": 7,
+    "holes": [
+      1,
+      3,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": true
+  },
+  {
+    "degree": 7,
+    "holes": [
+      1,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": true
+  },
+  {
+    "degree": 7,
+    "holes": [
+      2,
+      4,
+      6
+    ],
+    "unit_trace": [],
+    "explicit_exception": true
+  },
+  {
+    "degree": 8,
+    "holes": [
+      1,
+      3,
+      5
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 8,
+    "holes": [
+      1,
+      3,
+      6
+    ],
+    "unit_trace": [],
+    "explicit_exception": true
+  },
+  {
+    "degree": 8,
+    "holes": [
+      1,
+      3,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 8,
+    "holes": [
+      1,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 8,
+    "holes": [
+      1,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 8,
+    "holes": [
+      1,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 8,
+    "holes": [
+      2,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 8,
+    "holes": [
+      2,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 8,
+    "holes": [
+      2,
+      5,
+      7
+    ],
+    "unit_trace": [],
+    "explicit_exception": true
+  },
+  {
+    "degree": 8,
+    "holes": [
+      3,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      3,
+      5
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      3,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      3,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      3,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": true
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      4,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      1,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      2,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      2,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      2,
+      4,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      2,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      2,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": true
+  },
+  {
+    "degree": 9,
+    "holes": [
+      2,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      3,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      3,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      3,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 9,
+    "holes": [
+      4,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      3,
+      5
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      3,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": true
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      3,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      3,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      3,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      4,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      4,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      5,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      1,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      4,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      4,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      5,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      2,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      3,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      3,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      3,
+      5,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      3,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      3,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      3,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      4,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      4,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 10,
+    "holes": [
+      4,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": true
+  },
+  {
+    "degree": 10,
+    "holes": [
+      5,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      3,
+      5
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      3,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      3,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      3,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      3,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      3,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      4,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      4,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      4,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      5,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      5,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      6,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      7,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      1,
+      8,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      4,
+      6
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      4,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      4,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      4,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      4,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      5,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      5,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      6,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      7,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      2,
+      8,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      5,
+      7
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      5,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      5,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      5,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      6,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      7,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      3,
+      8,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      4,
+      6,
+      8
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      4,
+      6,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      4,
+      6,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      4,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      4,
+      7,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      4,
+      8,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 6,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      },
+      {
+        "coefficient": 7,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      5,
+      7,
+      9
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 10,
+        "reversed": true
+      },
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 3,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 6,
+        "reversed": true
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      5,
+      7,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 8,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      5,
+      8,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 2,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 4,
+        "reversed": false
+      },
+      {
+        "coefficient": 6,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  },
+  {
+    "degree": 11,
+    "holes": [
+      6,
+      8,
+      10
+    ],
+    "unit_trace": [
+      {
+        "coefficient": 2,
+        "reversed": true
+      },
+      {
+        "coefficient": 4,
+        "reversed": true
+      },
+      {
+        "coefficient": 7,
+        "reversed": true
+      },
+      {
+        "coefficient": 9,
+        "reversed": true
+      },
+      {
+        "coefficient": 1,
+        "reversed": false
+      },
+      {
+        "coefficient": 3,
+        "reversed": false
+      },
+      {
+        "coefficient": 5,
+        "reversed": false
+      }
+    ],
+    "explicit_exception": false
+  }
+]
