@@ -1,0 +1,156 @@
+[
+  {
+    "iteration": 0,
+    "overlap_upper": 1.8201714936621802,
+    "worst_eigenvalue": -0.48855951404540154,
+    "negative_directions": 1096,
+    "seconds": 5.133614597000019
+  },
+  {
+    "iteration": 1,
+    "overlap_upper": 1.679766614162278,
+    "worst_eigenvalue": -0.22391442641451723,
+    "negative_directions": 1096,
+    "seconds": 12.46692801200004
+  },
+  {
+    "iteration": 2,
+    "overlap_upper": 1.5983954830697238,
+    "worst_eigenvalue": -0.181532596057712,
+    "negative_directions": 1096,
+    "seconds": 22.807681673000047
+  },
+  {
+    "iteration": 3,
+    "overlap_upper": 1.545409262593037,
+    "worst_eigenvalue": -0.14548083313525248,
+    "negative_directions": 1096,
+    "seconds": 38.242300451999995
+  },
+  {
+    "iteration": 4,
+    "overlap_upper": 1.5111877950103376,
+    "worst_eigenvalue": -0.12874777728755032,
+    "negative_directions": 1096,
+    "seconds": 59.25737325800003
+  },
+  {
+    "iteration": 5,
+    "overlap_upper": 1.482313400546217,
+    "worst_eigenvalue": -0.10496023203658389,
+    "negative_directions": 1096,
+    "seconds": 86.95431032099998
+  },
+  {
+    "iteration": 6,
+    "overlap_upper": 1.4559333665887277,
+    "worst_eigenvalue": -0.08861301465289842,
+    "negative_directions": 1096,
+    "seconds": 127.254708392
+  },
+  {
+    "iteration": 7,
+    "overlap_upper": 1.431787532854425,
+    "worst_eigenvalue": -0.08817236631777982,
+    "negative_directions": 1096,
+    "seconds": 177.628774647
+  },
+  {
+    "iteration": 8,
+    "overlap_upper": 1.4113471512967348,
+    "worst_eigenvalue": -0.07842125143934618,
+    "negative_directions": 1096,
+    "seconds": 236.621651037
+  },
+  {
+    "iteration": 9,
+    "overlap_upper": 1.3930906907993357,
+    "worst_eigenvalue": -0.07016377678480143,
+    "negative_directions": 1095,
+    "seconds": 317.82783800800007
+  },
+  {
+    "iteration": 10,
+    "overlap_upper": 1.375358545327137,
+    "worst_eigenvalue": -0.06597205469229608,
+    "negative_directions": 1093,
+    "seconds": 407.39637276400003
+  },
+  {
+    "iteration": 11,
+    "overlap_upper": 1.3613069233312942,
+    "worst_eigenvalue": -0.05903138159325724,
+    "negative_directions": 1088,
+    "seconds": 502.9430244560001
+  },
+  {
+    "iteration": 12,
+    "overlap_upper": 1.3471247225033638,
+    "worst_eigenvalue": -0.055736703841298314,
+    "negative_directions": 1076,
+    "seconds": 615.363302603
+  },
+  {
+    "iteration": 13,
+    "overlap_upper": 1.3335694174748018,
+    "worst_eigenvalue": -0.04894649004306204,
+    "negative_directions": 1072,
+    "seconds": 737.3258176070001
+  },
+  {
+    "iteration": 14,
+    "overlap_upper": 1.3185980419091887,
+    "worst_eigenvalue": -0.04927861295635039,
+    "negative_directions": 1036,
+    "seconds": 852.2909524080001
+  },
+  {
+    "iteration": 15,
+    "overlap_upper": 1.3069538041316655,
+    "worst_eigenvalue": -0.04418620472500235,
+    "negative_directions": 985,
+    "seconds": 984.1155462040001
+  },
+  {
+    "iteration": 16,
+    "overlap_upper": 1.2951327817314942,
+    "worst_eigenvalue": -0.04145241620326374,
+    "negative_directions": 971,
+    "seconds": 1118.023582547
+  },
+  {
+    "iteration": 17,
+    "overlap_upper": 1.2830982100434412,
+    "worst_eigenvalue": -0.037286232103872614,
+    "negative_directions": 930,
+    "seconds": 1258.682911363
+  },
+  {
+    "iteration": 18,
+    "overlap_upper": 1.2722278122249868,
+    "worst_eigenvalue": -0.03532933962166266,
+    "negative_directions": 926,
+    "seconds": 1389.7433451660002
+  },
+  {
+    "iteration": 19,
+    "overlap_upper": 1.262049610939062,
+    "worst_eigenvalue": -0.03205077531990649,
+    "negative_directions": 895,
+    "seconds": 1558.0609363350002
+  },
+  {
+    "iteration": 20,
+    "overlap_upper": 1.2539599828357144,
+    "worst_eigenvalue": -0.03203421573260763,
+    "negative_directions": 896,
+    "seconds": 1719.1284792969998
+  },
+  {
+    "iteration": 21,
+    "overlap_upper": 1.2455695706804808,
+    "worst_eigenvalue": -0.0266238629364976,
+    "negative_directions": 863,
+    "seconds": 1894.7907670719999
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "seconds": 600.6475090409999,
+  "status": 2,
+  "diagnostics": [
+    2.0,
+    2260.0,
+    1.562493789882289e-05,
+    2.6142530943783483e-07,
+    3.504544740704895e-07
+  ],
+  "overlap": 1.0499294556656453,
+  "equality_error": 8.249049629815985e-06,
+  "inequality_error": 0.00020472262618764715,
+  "minimum_eigenvalue": -0.00024866166826420716,
+  "warning": "Numerical experiment only; no exact certificate",
+  "original_equality_error": 8.249049629815985e-06,
+  "original_inequality_error": 0.0002047226261876464,
+  "original_minimum_eigenvalue": -0.0003722317967127311
+}
