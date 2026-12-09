@@ -9,3 +9,4 @@ Recovered research sources and associated verification programs. Each entry link
 - [Uniform late-seed obstructions for spacing-five unfair factors](spacing5_uniform_proof_bundle/) — replayed `verify_spacing5.py`.
 - [Reciprocal-defect audit for the unfair 0–1 polynomial conjecture](unfair_dice_audit/) — replayed `verify_certificates.py`.
 - [One-gap theorem and local gap matching](unfair_dice_one_gap/).
+- [Permutation-fair dice](permutation-fairness/) gives face-count lower bounds and insertion obstructions for fair orderings.
