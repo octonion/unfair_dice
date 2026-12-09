@@ -1,0 +1,16 @@
+{
+  "all_checks_passed": true,
+  "terminal_identity_parameter_pairs": 272,
+  "local_polynomial_parameter_pairs": 79,
+  "theorem_and_deviation_samples": 36,
+  "example": {
+    "b": 5,
+    "k": 31,
+    "a": "1/4",
+    "canonical_first_negative": 222,
+    "paired_first_negative": 397,
+    "paired_coefficient_at_222": "3172839980678042989/18446744073709551616",
+    "paired_coefficient_at_397": "-558145239525037742713434055515423325495/21778071482940061661655974875633165533184"
+  },
+  "scope": "Finite exact checks; the general conjecture is not proved."
+}
