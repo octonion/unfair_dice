@@ -1,0 +1,108 @@
+[
+  {
+    "b": 3,
+    "k": 5,
+    "cap_multiplier": 35,
+    "verdict": "no finite polynomial cofactor: all generic branches die and every algebraic branch is excluded",
+    "generic_branches_dead": 8,
+    "max_generic_death_index": 46,
+    "candidate_factors_before_feasibility_test": {},
+    "candidate_factors_after_feasibility_test": {},
+    "nonintegral_factors_pruned": {},
+    "monic_factors_requiring_continuation": {},
+    "survivors": "[]",
+    "elapsed_seconds": 0.045
+  },
+  {
+    "b": 5,
+    "k": 7,
+    "cap_multiplier": 35,
+    "verdict": "no finite polynomial cofactor: all generic branches die and every algebraic branch is excluded",
+    "generic_branches_dead": 71,
+    "max_generic_death_index": 108,
+    "candidate_factors_before_feasibility_test": {
+      "2*a - 1": 5
+    },
+    "candidate_factors_after_feasibility_test": {
+      "2*a - 1": 5
+    },
+    "nonintegral_factors_pruned": {
+      "2*a - 1": 5
+    },
+    "monic_factors_requiring_continuation": {},
+    "survivors": "[]",
+    "elapsed_seconds": 0.411
+  },
+  {
+    "b": 5,
+    "k": 11,
+    "cap_multiplier": 35,
+    "verdict": "no finite polynomial cofactor: all generic branches die and every algebraic branch is excluded",
+    "generic_branches_dead": 202,
+    "max_generic_death_index": 164,
+    "candidate_factors_before_feasibility_test": {
+      "2*a - 1": 18,
+      "3*a - 1": 1
+    },
+    "candidate_factors_after_feasibility_test": {
+      "2*a - 1": 18,
+      "3*a - 1": 1
+    },
+    "nonintegral_factors_pruned": {
+      "2*a - 1": 18,
+      "3*a - 1": 1
+    },
+    "monic_factors_requiring_continuation": {},
+    "survivors": "[]",
+    "elapsed_seconds": 1.257
+  },
+  {
+    "b": 5,
+    "k": 19,
+    "cap_multiplier": 35,
+    "verdict": "no finite polynomial cofactor: all generic branches die and every algebraic branch is excluded",
+    "generic_branches_dead": 919,
+    "max_generic_death_index": 276,
+    "candidate_factors_before_feasibility_test": {
+      "2*a - 1": 40,
+      "3*a - 1": 1
+    },
+    "candidate_factors_after_feasibility_test": {
+      "2*a - 1": 40,
+      "3*a - 1": 1
+    },
+    "nonintegral_factors_pruned": {
+      "2*a - 1": 40,
+      "3*a - 1": 1
+    },
+    "monic_factors_requiring_continuation": {},
+    "survivors": "[]",
+    "elapsed_seconds": 6.315
+  },
+  {
+    "b": 7,
+    "k": 9,
+    "cap_multiplier": 35,
+    "verdict": "no finite polynomial cofactor: all generic branches die and every algebraic branch is excluded",
+    "generic_branches_dead": 708,
+    "max_generic_death_index": 212,
+    "candidate_factors_before_feasibility_test": {
+      "2*a - 1": 67,
+      "3*a - 1": 5,
+      "15*a**3 - 10*a**2 + 4*a - 1": 1
+    },
+    "candidate_factors_after_feasibility_test": {
+      "2*a - 1": 67,
+      "3*a - 1": 5,
+      "15*a**3 - 10*a**2 + 4*a - 1": 1
+    },
+    "nonintegral_factors_pruned": {
+      "2*a - 1": 67,
+      "3*a - 1": 5,
+      "15*a**3 - 10*a**2 + 4*a - 1": 1
+    },
+    "monic_factors_requiring_continuation": {},
+    "survivors": "[]",
+    "elapsed_seconds": 5.921
+  }
+]
