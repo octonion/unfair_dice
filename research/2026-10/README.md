@@ -10,3 +10,5 @@ Recovered research sources and associated verification programs. Each entry link
 - [Reciprocal-defect audit for the unfair 0–1 polynomial conjecture](unfair_dice_audit/) — replayed `verify_certificates.py`.
 - [One-gap theorem and local gap matching](unfair_dice_one_gap/).
 - [Permutation-fair dice](permutation-fairness/) gives face-count lower bounds and insertion obstructions for fair orderings.
+
+- [Four-term multinomial fibers and two-output-gap reductions](four-term-fiber/) includes the directional log-concavity proof, a corrected spectral coefficient formula, and exact checks.
