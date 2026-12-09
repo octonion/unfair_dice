@@ -2,6 +2,7 @@
 
 Recovered research sources and associated verification programs. Each entry links to its working notes or original package.
 
+- [algebraic exception audit](algebraic-exception-audit/) — replayed `algebraic_exception_audit.py`.
 - [Unfair dice: arithmetic finite-completion certificates](finite-completion/) — replayed `unfair_dice_odd_branch_audit.py`, `arithmetic_completion_audit.py`.
 - [odd b](odd-b/) — replayed `odd_b_small_parameter_check.py`, `norm_flip_trace_certificate.py`.
 - [Generalizations of the proof of Monthly Problem 12531](reflection-lemmas/).
