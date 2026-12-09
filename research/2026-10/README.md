@@ -1,0 +1,10 @@
+# October 2026 research
+
+Recovered research sources and associated verification programs. Each entry links to its working notes or original package.
+
+- [Unfair dice: arithmetic finite-completion certificates](finite-completion/) — replayed `unfair_dice_odd_branch_audit.py`, `arithmetic_completion_audit.py`.
+- [odd b](odd-b/) — replayed `odd_b_small_parameter_check.py`, `norm_flip_trace_certificate.py`.
+- [Generalizations of the proof of Monthly Problem 12531](reflection-lemmas/).
+- [Uniform late-seed obstructions for spacing-five unfair factors](spacing5_uniform_proof_bundle/) — replayed `verify_spacing5.py`.
+- [Reciprocal-defect audit for the unfair 0–1 polynomial conjecture](unfair_dice_audit/) — replayed `verify_certificates.py`.
+- [One-gap theorem and local gap matching](unfair_dice_one_gap/).

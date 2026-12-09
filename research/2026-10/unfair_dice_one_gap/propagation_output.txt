@@ -1,0 +1,87 @@
+1 [0] [0] True ('overshoot', 'av-1', 'x**3 - 2*x**2 + x + 1') values 20 sec 0.06
+2 [0, 1] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 27 sec 0.02
+3 [0, 1, 2] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 37 sec 0.01
+4 [0, 1, 2, 3] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 47 sec 0.01
+4 [0, 1] [0, 2] True ('nonzero equation', 'low5', '1') values 23 sec 0.0
+5 [0, 1, 2, 3, 4] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 57 sec 0.01
+5 [0, 1, 4] [0, 2] True ('overshoot', 'high6', '2 - x') values 26 sec 0.0
+6 [0, 1, 2, 3, 4, 5] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 67 sec 0.01
+6 [0, 1, 2] [0, 3] True ('nonzero equation', 'low7', '1') values 33 sec 0.0
+6 [0, 1] [0, 2, 4] True ('nonzero equation', 'low7', '1') values 33 sec 0.0
+7 [0, 1, 2, 3, 4, 5, 6] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 77 sec 0.02
+7 [0, 1, 2, 6] [0, 3] True ('overshoot', 'high9', '2 - x') values 35 sec 0.0
+7 [0, 1, 6] [0, 2, 4] True ('overshoot', 'high8', '2 - x') values 34 sec 0.0
+8 [0, 1, 2, 3, 4, 5, 6, 7] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 87 sec 0.02
+8 [0, 1, 2, 3] [0, 4] True ('nonzero equation', 'low9', '1') values 43 sec 0.0
+8 [0, 1, 2, 6, 7] [0, 3] True ('overshoot', 'high9', '2 - x') values 38 sec 0.0
+8 [0, 1, 4, 5] [0, 2] True ('nonzero equation', 'low9', '1') values 43 sec 0.0
+8 [0, 1] [0, 2, 4, 6] True ('nonzero equation', 'low9', '1') values 43 sec 0.0
+9 [0, 1, 2, 3, 4, 5, 6, 7, 8] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 97 sec 0.02
+9 [0, 1, 2, 3, 8] [0, 4] True ('overshoot', 'high12', '2 - x') values 44 sec 0.0
+9 [0, 1, 2] [0, 3, 6] True ('nonzero equation', 'low10', '1') values 48 sec 0.01
+9 [0, 1, 4, 5, 8] [0, 2] True ('overshoot', 'high10', '2 - x') values 42 sec 0.0
+9 [0, 1, 8] [0, 2, 4, 6] True ('overshoot', 'high10', '2 - x') values 42 sec 0.0
+10 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 107 sec 0.02
+10 [0, 1, 2, 3, 4] [0, 5] True ('nonzero equation', 'low11', '1') values 53 sec 0.0
+10 [0, 1, 2, 3, 8, 9] [0, 4] True ('overshoot', 'high12', '2 - x') values 47 sec 0.0
+10 [0, 1, 2, 9] [0, 3, 6] True ('overshoot', 'high12', '2 - x') values 47 sec 0.0
+10 [0, 1, 4, 5] [0, 2, 8] True ('overshoot', 'high12', 'x + 1') values 47 sec 0.0
+10 [0, 1] [0, 2, 4, 6, 8] True ('nonzero equation', 'low11', '1') values 53 sec 0.01
+11 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 117 sec 0.02
+11 [0, 1, 2, 3, 4, 10] [0, 5] True ('overshoot', 'high15', '2 - x') values 53 sec 0.0
+11 [0, 1, 2, 3, 8, 9, 10] [0, 4] True ('overshoot', 'high12', '2 - x') values 50 sec 0.0
+11 [0, 1, 2, 9, 10] [0, 3, 6] True ('overshoot', 'high12', '2 - x') values 50 sec 0.0
+11 [0, 1, 4, 5, 10] [0, 2, 8] True ('overshoot', 'low12', '2') values 48 sec 0.0
+11 [0, 1, 10] [0, 2, 4, 6, 8] True ('overshoot', 'high12', '2 - x') values 50 sec 0.0
+12 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 127 sec 0.02
+12 [0, 1, 2, 3, 4, 5] [0, 6] True ('nonzero equation', 'low13', '1') values 63 sec 0.01
+12 [0, 1, 2, 3, 4, 10, 11] [0, 5] True ('overshoot', 'high15', '2 - x') values 56 sec 0.0
+12 [0, 1, 2, 3] [0, 4, 8] True ('nonzero equation', 'low13', '1') values 63 sec 0.01
+12 [0, 1, 2, 6, 7, 8] [0, 3] True ('nonzero equation', 'low13', '1') values 63 sec 0.01
+12 [0, 1, 2] [0, 3, 6, 9] True ('nonzero equation', 'low13', '1') values 63 sec 0.01
+12 [0, 1, 4, 5, 8, 9] [0, 2] True ('nonzero equation', 'low13', '1') values 63 sec 0.01
+12 [0, 1, 6, 7] [0, 2, 4] True ('nonzero equation', 'low13', '1') values 63 sec 0.01
+12 [0, 1] [0, 2, 4, 6, 8, 10] True ('nonzero equation', 'low13', '1') values 63 sec 0.01
+13 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 137 sec 0.03
+13 [0, 1, 2, 3, 4, 5, 12] [0, 6] True ('overshoot', 'high18', '2 - x') values 62 sec 0.0
+13 [0, 1, 2, 3, 4, 10, 11, 12] [0, 5] True ('overshoot', 'high15', '2 - x') values 59 sec 0.0
+13 [0, 1, 2, 3, 12] [0, 4, 8] True ('overshoot', 'high16', '2 - x') values 60 sec 0.0
+13 [0, 1, 2, 6, 7, 8, 12] [0, 3] True ('overshoot', 'high15', '2 - x') values 59 sec 0.0
+13 [0, 1, 2, 12] [0, 3, 6, 9] True ('overshoot', 'high15', '2 - x') values 59 sec 0.06
+13 [0, 1, 4, 5, 8, 9, 12] [0, 2] True ('overshoot', 'high14', '2 - x') values 58 sec 0.0
+13 [0, 1, 6, 7, 12] [0, 2, 4] True ('overshoot', 'high14', '2 - x') values 58 sec 0.0
+13 [0, 1, 12] [0, 2, 4, 6, 8, 10] True ('overshoot', 'high14', '2 - x') values 58 sec 0.0
+14 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 147 sec 0.03
+14 [0, 1, 2, 3, 4, 5, 6] [0, 7] True ('nonzero equation', 'low15', '1') values 73 sec 0.01
+14 [0, 1, 2, 3, 4, 5, 12, 13] [0, 6] True ('overshoot', 'high18', '2 - x') values 65 sec 0.0
+14 [0, 1, 2, 3, 4, 10, 11, 12, 13] [0, 5] True ('overshoot', 'high15', '2 - x') values 62 sec 0.0
+14 [0, 1, 2, 3, 12, 13] [0, 4, 8] True ('overshoot', 'high16', '2 - x') values 63 sec 0.0
+14 [0, 1, 2, 6, 7, 8, 12, 13] [0, 3] True ('overshoot', 'high15', '2 - x') values 62 sec 0.0
+14 [0, 1, 2, 12, 13] [0, 3, 6, 9] True ('overshoot', 'high15', '2 - x') values 62 sec 0.0
+14 [0, 1, 4, 5, 8, 9] [0, 2, 12] True ('overshoot', 'high16', 'x + 1') values 63 sec 0.0
+14 [0, 1, 6, 7] [0, 2, 4, 12] True ('overshoot', 'high18', 'x + 1') values 64 sec 0.0
+14 [0, 1] [0, 2, 4, 6, 8, 10, 12] True ('nonzero equation', 'low15', '1') values 73 sec 0.01
+15 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 157 sec 0.04
+15 [0, 1, 2, 3, 4, 5, 6, 14] [0, 7] True ('overshoot', 'high21', '2 - x') values 71 sec 0.0
+15 [0, 1, 2, 3, 4, 5, 12, 13, 14] [0, 6] True ('overshoot', 'high18', '2 - x') values 68 sec 0.0
+15 [0, 1, 2, 3, 4] [0, 5, 10] True ('nonzero equation', 'low16', '1') values 78 sec 0.01
+15 [0, 1, 2, 3, 12, 13, 14] [0, 4, 8] True ('overshoot', 'high16', '2 - x') values 66 sec 0.0
+15 [0, 1, 2, 6, 7, 8] [0, 3, 12] True ('overshoot', 'high18', 'x + 1') values 68 sec 0.0
+15 [0, 1, 2] [0, 3, 6, 9, 12] True ('nonzero equation', 'low16', '1') values 78 sec 0.01
+15 [0, 1, 4, 5, 8, 9, 14] [0, 2, 12] True ('overshoot', 'low16', '2') values 64 sec 0.0
+15 [0, 1, 6, 7, 14] [0, 2, 4, 12] True ('overshoot', 'high16', '2 - x') values 66 sec 0.0
+15 [0, 1, 14] [0, 2, 4, 6, 8, 10, 12] True ('overshoot', 'high16', '2 - x') values 66 sec 0.0
+16 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] [0] True ('overshoot', 'av1', 'x**2 - 2*x + 2') values 167 sec 0.03
+16 [0, 1, 2, 3, 4, 5, 6, 7] [0, 8] True ('nonzero equation', 'low17', '1') values 83 sec 0.01
+16 [0, 1, 2, 3, 4, 5, 6, 14, 15] [0, 7] True ('overshoot', 'high21', '2 - x') values 74 sec 0.0
+16 [0, 1, 2, 3, 4, 5, 12, 13, 14, 15] [0, 6] True ('overshoot', 'high18', '2 - x') values 71 sec 0.0
+16 [0, 1, 2, 3, 4, 15] [0, 5, 10] True ('overshoot', 'high20', '2 - x') values 73 sec 0.0
+16 [0, 1, 2, 3, 8, 9, 10, 11] [0, 4] True ('nonzero equation', 'low17', '1') values 83 sec 0.01
+16 [0, 1, 2, 3] [0, 4, 8, 12] True ('nonzero equation', 'low17', '1') values 83 sec 0.01
+16 [0, 1, 2, 6, 7, 8, 15] [0, 3, 12] True ('overshoot', 'low18', '2') values 68 sec 0.0
+16 [0, 1, 2, 15] [0, 3, 6, 9, 12] True ('overshoot', 'high18', '2 - x') values 71 sec 0.0
+16 [0, 1, 4, 5, 8, 9, 12, 13] [0, 2] True ('nonzero equation', 'low17', '1') values 83 sec 0.01
+16 [0, 1, 4, 5] [0, 2, 8, 10] True ('nonzero equation', 'low17', '1') values 83 sec 0.01
+16 [0, 1, 6, 7] [0, 2, 4, 12, 14] True ('overshoot', 'high18', 'x + 1') values 71 sec 0.0
+16 [0, 1, 8, 9] [0, 2, 4, 6] True ('nonzero equation', 'low17', '1') values 83 sec 0.01
+16 [0, 1] [0, 2, 4, 6, 8, 10, 12, 14] True ('nonzero equation', 'low17', '1') values 83 sec 0.01

@@ -38,3 +38,5 @@ Two exact witnesses at factor degrees 7 and 13 show why the [box inequalities](r
 The original [Gurobi](gurobi/) and [Hexaly](hexaly/) search programs remain available. The [exploratory moment computations](research/numerical_experiments/) were inconclusive and play no role in the proofs.
 
 [Generalized crossing criterion and exhaustive small-support check](research/support/generalized_crossing.md).
+
+[October 2026 research sources and verification code](research/2026-10/README.md).
