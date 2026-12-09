@@ -36,3 +36,5 @@ The [audit record](AUDIT.md) gives coverage counts, corrections, external proof 
 Two exact witnesses at factor degrees 7 and 13 show why the [box inequalities](research/moments/global_overlap_research_note.md) and even [unweighted square positivity](research/moments/square_positive_research_note.md) allow overlap greater than one. Tensor powers amplify the gap. The stronger witness fails an explicit weighted square. The [reflection note](research/moments/positive_reflection_note.md) gives an equivalent cubic moment inequality that remains open.
 
 The original [Gurobi](gurobi/) and [Hexaly](hexaly/) search programs remain available. The [exploratory moment computations](research/numerical_experiments/) were inconclusive and play no role in the proofs.
+
+[Generalized crossing criterion and exhaustive small-support check](research/support/generalized_crossing.md).
