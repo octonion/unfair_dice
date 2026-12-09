@@ -14,3 +14,5 @@ Recovered research sources and associated verification programs. Each entry link
 - [Four-term multinomial fibers and two-output-gap reductions](four-term-fiber/) includes the directional log-concavity proof, a corrected spectral coefficient formula, and exact checks.
 
 - [First-zero short-factor exclusion and mixed packet minors](short-factors-and-packets/), with the [interval-factorization proof](reflection-lemmas/interval-factorization.md).
+
+- [Spacing-three theorem and original verification programs](spacing-three/) and [two sufficient conditions for the two-barrier conclusion](two-barrier/).
