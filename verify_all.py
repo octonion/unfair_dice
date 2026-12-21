@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent
 SUPPORT = ROOT / "research/support"
 MOMENTS = ROOT / "research/moments"
 ARITH = ROOT / "research/arithmetic"
+MINCOEF = ROOT / "research/2026-12/minimum-coefficient"
 GENERATORS = {
     "g3_small_width_certificates.json": "certify_g3_widths.py",
     "g3_nine_row_certificates.json": "certify_g3_nine_rows.py",
@@ -35,7 +36,7 @@ def run(folder, script, *args):
         result.check_returncode()
     print(
         result.stdout.strip()
-        if folder in (SUPPORT, ARITH, MOMENTS)
+        if folder in (SUPPORT, ARITH, MOMENTS, MINCOEF)
         else result.stdout.splitlines()[-1]
     )
 
@@ -91,6 +92,7 @@ def verify():
     run(ARITH, "check_fixed_size_unfair_dice.py")
     run(ARITH, "verify_unfair_dice_proof_attempt.py", "--exhaustive-supports")
     run(ARITH, "check_unfair_dice_addendum.py")
+    run(MINCOEF, "verify.py")
     print("All local exact checks passed. Separate external replays are documented in AUDIT.md.")
 
 
